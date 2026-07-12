@@ -83,10 +83,6 @@ This "PRD-and-prompt-first" approach lets me operate like a small studio while w
 ![Razorpay](https://img.shields.io/badge/Razorpay-0C2451?style=flat-square&logo=razorpay&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
-**AI-Assisted Dev Tools**
-
-`Replit Agent` · `Google AI Studio` · `Cursor` · `Bolt` · `Lovable`
-
 ---
 
 ## 💡 What I'm Building
@@ -121,16 +117,22 @@ Here's a look at some of the products I've designed and shipped, spanning legal 
 ---
 
 ## 📊 GitHub Stats
-
+ 
 <div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=abdsamad-dev&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=abdsamad-dev&layout=compact&theme=tokyonight&hide_border=true)
-
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=abdsamad-dev&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+&nbsp;&nbsp;
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdsamad-dev&layout=compact&theme=tokyonight&hide_border=true" />
 </div>
-
-> **Note:** Update the `username=` parameter above with your exact GitHub username so the stats cards render correctly.
+<br/>
+<div align="center">
+[![GitHub Streak](https://streak-stats.demolab.com?user=abdsamad-dev&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+ 
+</div>
+<br/>
+<div align="center">
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=abdsamad-dev&theme=tokyo-night&hide_border=true&area=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+ 
+</div>
 
 ---
 
