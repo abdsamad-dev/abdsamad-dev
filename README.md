@@ -109,7 +109,7 @@ Here's a look at some of the products I've designed and shipped, spanning legal 
 
 ## 📫 Let's Connect
 
-[![Instagram](https://img.shields.io/badge/Instagram-@asamad__dev-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/asamad_dev)
+[![Instagram](https://img.shields.io/badge/Instagram-@ad_samad_-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/ad_samad_)
 
 Always open to conversations about AI-powered products, building for the Indian market, or agentic development workflows. Feel free to reach out or explore my repositories below.
 
