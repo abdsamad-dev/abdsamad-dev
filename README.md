@@ -21,7 +21,7 @@ Here are some ideas to get you started:
 
 ### Independent Developer | Building AI-Powered Products for Bharat 🇮🇳
 
-[![Instagram](https://img.shields.io/badge/Instagram-@asamad__dev-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/asamad_dev)
+[![Instagram](https://img.shields.io/badge/Instagram-@ad_samad_-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ad_samad_)
 ![Location](https://img.shields.io/badge/Based%20in-Lucknow%2C%20India-orange?style=for-the-badge&logo=googlemaps&logoColor=white)
 ![Focus](https://img.shields.io/badge/Focus-AI%20%2B%20SaaS%20%2B%20Mobile-blueviolet?style=for-the-badge)
 
